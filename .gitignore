@@ -1,1 +1,7 @@
 node_modules
+._.git
+._.gitignore
+._index.js
+._index.test.js
+._package.json
+._README.md
